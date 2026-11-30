@@ -1,10 +1,10 @@
 ---
 layout: default
-title: Projects
+title: Portfolio
 ---
 
-# Elliott's Portfolio
-Currently using this website as my portfolio, but this will also be where my future endeavours will be uploaded!
+# Portfolio
+Welcome to my website and portfolio, where my all my current and future endeavours will be uploaded!
 
 ## Main Game Project: [Clocking Out](https://yeowchie-compiler.itch.io/clocking-out)  
 
