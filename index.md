@@ -11,4 +11,4 @@ Welcome to my website and portfolio, where my all my current and future endeavou
 Clocking out is a high-fidelity prototype that I developed with my classmates at the Academy of Interactive Entertainment (AIE).  
 My main role in the production of this game was game systems design and programming. I also worked on level and game optimisation, along with debugging issues found by the QA team. 
 
-[Download my Game](/assets/files/ClockingOutFinalBuild.zip)
+[Download Our Game](/assets/files/ClockingOutFinalBuild.zip)
